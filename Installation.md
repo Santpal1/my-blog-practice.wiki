@@ -1,7 +1,7 @@
 ## Installation
 
 1. Clone the repo:
-git clone https://github.com/your-username/my-blog-practice.git
+git clone https://https://github.com/Santpal1/my-blog-practice.git
 
 csharp
 Copy
